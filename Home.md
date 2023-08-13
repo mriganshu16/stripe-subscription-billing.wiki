@@ -1,0 +1,6 @@
+``Welcome to the stripe-subscription-billing wiki!
+API to be used... 
+Secret Key
+"sk_test_51NdbGkSAGy1jPQbbUg3ta4sPOvqkrKXTPv3QLHzcKQcwN3pw9GRcpKEVTMewOzBAnU4mJrQDGWh4QxOHbov23vyH004VfuEDPT"
+Publishable Key
+"pk_test_51NdbGkSAGy1jPQbbHKn25DlGXuINbzXiNcteLH9r1tfj8KpzJuI9ZzJdrq7eWdIpx1hQeHaw4Bwu3fW0HsBx4LHp00v6ZIlKx1"
